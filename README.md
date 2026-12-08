@@ -4,24 +4,23 @@ Every open internship and graduate role at 31 AI labs and AI & machine learning 
 
 From **[QuantScraper](https://quant-scraper.com/ai?for=students)**, where you can filter these by city, firm and focus, and see experienced roles too. Also: [2027 Quant Internships & Graduate Roles](https://github.com/quant-scraper/Quant-Student-Roles) · [2027 Big Tech Internships & Graduate Roles](https://github.com/quant-scraper/Big-Tech-Student-Roles).
 
-**34** internships · **26** graduate roles · updated 2026-12-07 17:03 UTC
+**27** internships · **25** graduate roles · updated 2026-12-08 05:41 UTC
 
 ## Where the roles are
 
 | | Americas | Europe, Middle East & Africa | Asia Pacific | All |
 |---|---:|---:|---:|---:|
-| Research | [18](https://quant-scraper.com/ai?for=students&discipline=research&region=AMER) | [7](https://quant-scraper.com/ai?for=students&discipline=research&region=EMEA) | — | [23](https://quant-scraper.com/ai?for=students&discipline=research) |
+| Research | [11](https://quant-scraper.com/ai?for=students&discipline=research&region=AMER) | [5](https://quant-scraper.com/ai?for=students&discipline=research&region=EMEA) | — | [15](https://quant-scraper.com/ai?for=students&discipline=research) |
 | Engineering & technology | [26](https://quant-scraper.com/ai?for=students&discipline=technology&region=AMER) | [9](https://quant-scraper.com/ai?for=students&discipline=technology&region=EMEA) | [2](https://quant-scraper.com/ai?for=students&discipline=technology&region=APAC) | [37](https://quant-scraper.com/ai?for=students&discipline=technology) |
 
 <sub>A role open in several regions counts once in each.</sub>
 
 ## Contents
 
-- [Internships](#internships) (34)
-  - [Research](#research--internships) (22)
+- [Internships](#internships) (27)
+  - [Research](#research--internships) (15)
   - [Engineering & technology](#engineering--technology--internships) (12)
-- [Graduate roles](#graduate-roles) (26)
-  - [Research](#research--graduate-roles) (1)
+- [Graduate roles](#graduate-roles) (25)
   - [Engineering & technology](#engineering--technology--graduate-roles) (25)
 
 ## Internships
@@ -43,14 +42,7 @@ From **[QuantScraper](https://quant-scraper.com/ai?for=students)**, where you ca
 | **[Scale AI](https://quant-scraper.com/companies/scaleai)** | [Machine Learning Research Intern (Summer 2027)](https://job-boards.greenhouse.io/scaleai/jobs/4735665005) | New York, San Francisco | AI / ML | USD 120k–150k | Oct 20 |
 | **[Modal](https://quant-scraper.com/companies/modal)** | [ML Research Intern](https://jobs.ashbyhq.com/modal/38888294-6bc7-4dab-b072-6d0f0c2ed79a) | New York, San Francisco | AI / ML | USD 180k | Jul 28 |
 | **Mistral AI** | [Applied Scientist (Internship)](https://jobs.ashbyhq.com/mistral.ai/de46ba8b-00cb-4618-83df-66e15a78434e) | Paris, London | Forward deployed & solutions | — | Jul 3 |
-| **[Cohere](https://quant-scraper.com/companies/cohere)** | [Machine Learning Intern/Co-op (Winter 2027)](https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b) | London | AI / ML | — | May 13 |
-| ↳ | [Research Internship (Winter 2027)](https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785) | San Francisco, London +2 | AI / ML | — | May 1 |
-| **Mistral AI** | [AI Scientist Intern - (Internship, Masters or Phd)](https://jobs.ashbyhq.com/mistral.ai/7c401bbf-ee63-4fcd-a44a-a16b9b787697) | Palo Alto, Montreal | AI / ML | — | Mar 5 |
-| **[Applied Intuition](https://quant-scraper.com/companies/appliedintuition)** | [Research Intern - World-Action Foundation Model, Robotics](https://jobs.ashbyhq.com/applied/edc2528d-6e6c-4a67-b871-bfe7d9c890b4) | Sunnyvale | Robotics | USD 135k | Feb 13 |
-| ↳ | [Research Intern - Robotic Hardware, Simulation and Data](https://jobs.ashbyhq.com/applied/5bb0567a-8d07-4cc4-be7c-c06b31361883) | Sunnyvale | Robotics | USD 135k | Feb 13 |
-| ↳ | [Research Intern - Reinforcement Learning, Robotics](https://jobs.ashbyhq.com/applied/bb953f29-0059-4a40-aa9e-3a8c88733902) | Sunnyvale | Post-training & RL | USD 135k | Feb 13 |
-| ↳ | [Research Intern - 3D Vision and Generation, Self-Driving](https://jobs.ashbyhq.com/applied/91e0686e-272a-4780-b33d-d7860b94a7b4) | Sunnyvale | Multimodal | USD 135k | Feb 13 |
-| ↳ | [Research Intern - Reinforcement Learning, Self-Driving](https://jobs.ashbyhq.com/applied/ce58d9fd-f22b-4336-80b5-ba1e8d764526) | Sunnyvale | Post-training & RL | USD 135k | Sep 21, 2024 |
+| ↳ | [AI Scientist Intern - (Internship, Masters or Phd)](https://jobs.ashbyhq.com/mistral.ai/7c401bbf-ee63-4fcd-a44a-a16b9b787697) | Palo Alto, Montreal | AI / ML | — | Mar 5 |
 | **[Physical Intelligence](https://quant-scraper.com/companies/physicalintelligence)** | [Research Internships](https://jobs.ashbyhq.com/physicalintelligence/f020ff1a-4b4c-4415-8434-2da5010a7076) | San Francisco | AI / ML | — | Aug 24, 2024 |
 
 ### Engineering & technology — internships
@@ -71,12 +63,6 @@ From **[QuantScraper](https://quant-scraper.com/ai?for=students)**, where you ca
 | ↳ | [Software Engineering Intern (Summer 2027)](https://job-boards.greenhouse.io/scaleai/jobs/4730834005) | Doha | Software | — | — |
 
 ## Graduate roles
-
-### Research — graduate roles
-
-| Company | Role | Location | Focus | Salary | Posted |
-|---|---|---|---|---|---|
-| **[Applied Intuition](https://quant-scraper.com/companies/appliedintuition)** | [Research Engineer - New Grad (2027)](https://jobs.ashbyhq.com/applied/45fc41cd-8280-4010-ba1f-def6114b3e39) | Sunnyvale | AI / ML | USD 140k–200k | Aug 14 |
 
 ### Engineering & technology — graduate roles
 
