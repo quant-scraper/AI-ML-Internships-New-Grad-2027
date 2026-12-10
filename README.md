@@ -4,14 +4,14 @@ Every open internship and graduate role at 31 AI labs and AI & machine learning 
 
 From **[QuantScraper](https://quant-scraper.com/ai?for=students)**, where you can filter these by city, firm and focus, and see experienced roles too. Also: [2027 Quant Internships & Graduate Roles](https://github.com/quant-scraper/Quant-Student-Roles) · [2027 Big Tech Internships & Graduate Roles](https://github.com/quant-scraper/Big-Tech-Student-Roles).
 
-**27** internships · **25** graduate roles · updated 2026-12-09 07:42 UTC
+**27** internships · **27** graduate roles · updated 2026-12-10 01:31 UTC
 
 ## Where the roles are
 
 | | Americas | Europe, Middle East & Africa | Asia Pacific | All |
 |---|---:|---:|---:|---:|
 | Research | [11](https://quant-scraper.com/ai?for=students&discipline=research&region=AMER) | [5](https://quant-scraper.com/ai?for=students&discipline=research&region=EMEA) | — | [15](https://quant-scraper.com/ai?for=students&discipline=research) |
-| Engineering & technology | [26](https://quant-scraper.com/ai?for=students&discipline=technology&region=AMER) | [9](https://quant-scraper.com/ai?for=students&discipline=technology&region=EMEA) | [2](https://quant-scraper.com/ai?for=students&discipline=technology&region=APAC) | [37](https://quant-scraper.com/ai?for=students&discipline=technology) |
+| Engineering & technology | [28](https://quant-scraper.com/ai?for=students&discipline=technology&region=AMER) | [9](https://quant-scraper.com/ai?for=students&discipline=technology&region=EMEA) | [2](https://quant-scraper.com/ai?for=students&discipline=technology&region=APAC) | [39](https://quant-scraper.com/ai?for=students&discipline=technology) |
 
 <sub>A role open in several regions counts once in each.</sub>
 
@@ -20,8 +20,8 @@ From **[QuantScraper](https://quant-scraper.com/ai?for=students)**, where you ca
 - [Internships](#internships) (27)
   - [Research](#research--internships) (15)
   - [Engineering & technology](#engineering--technology--internships) (12)
-- [Graduate roles](#graduate-roles) (25)
-  - [Engineering & technology](#engineering--technology--graduate-roles) (25)
+- [Graduate roles](#graduate-roles) (27)
+  - [Engineering & technology](#engineering--technology--graduate-roles) (27)
 
 ## Internships
 
@@ -49,13 +49,13 @@ From **[QuantScraper](https://quant-scraper.com/ai?for=students)**, where you ca
 
 | Company | Role | Location | Focus | Salary | Posted |
 |---|---|---|---|---|---|
+| **[Cerebras](https://quant-scraper.com/companies/cerebras)** | [System Engineer Intern](https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b) | Sunnyvale | Systems | — | Dec 9 |
 | **[Mistral AI](https://quant-scraper.com/companies/mistral)** | [Applied AI, Forward Deployed Machine Learning Engineer - (Internship)](https://jobs.ashbyhq.com/mistral.ai/fcdb8407-20b9-4179-81b6-f2ca2c79a39b) | Paris | Forward deployed & solutions | — | Nov 24 |
 | **[Together AI](https://quant-scraper.com/companies/together)** | [Technical Writer Intern, Developer Experience (Summer 2027)](https://job-boards.greenhouse.io/togetherai/jobs/5271149007) | San Francisco | Software | USD 85k | Nov 3 |
 | **[Sierra](https://quant-scraper.com/companies/sierra)** | [Software Engineer Intern, Agent (London 2027)](https://jobs.ashbyhq.com/Sierra/7af8aa4e-ba84-49ba-bc53-19358f4564ff) | London | Agents | — | Oct 20 |
 | **[Physical Intelligence](https://quant-scraper.com/companies/physicalintelligence)** | [Mechatronics Intern](https://jobs.ashbyhq.com/physicalintelligence/0bcf909e-b38b-4276-91a1-e55c4c56a33a) | San Francisco | General | — | Sep 17 |
 | **Sierra** | [Software Engineer Intern, Agent (Summer 2027)](https://jobs.ashbyhq.com/Sierra/eb8e8b58-394b-43f0-b9bd-4f1407d9aa17) | Singapore | Agents | — | Sep 7 |
 | ↳ | [Software Engineer Intern, Agent (Summer 2027)](https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e) | San Francisco, New York | Agents | — | Aug 31 |
-| **[Decagon](https://quant-scraper.com/companies/decagon)** | [Engineering Intern (Summer 2027)](https://jobs.ashbyhq.com/decagon/16529089-a048-4bc3-8456-3f197135e00b) | San Francisco | General | USD 156k | Aug 20 |
 | **[Perplexity](https://quant-scraper.com/companies/perplexity)** | [Internship - Search Backend Infra Engineer](https://jobs.ashbyhq.com/Perplexity/be94e89b-89d5-4f2a-a58b-7929c8d97f92) | Belgrade | Software | — | Jul 1 |
 | ↳ | [Internship - Search Machine Learning Engineer](https://jobs.ashbyhq.com/Perplexity/71168628-1998-47d3-87a9-be7bc56a430d) | London | AI / ML | — | Apr 8 |
 | ↳ | [Internship - Search Machine Learning Engineer](https://jobs.ashbyhq.com/Perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2) | Belgrade | AI / ML | — | Jan 13 |
@@ -68,10 +68,12 @@ From **[QuantScraper](https://quant-scraper.com/ai?for=students)**, where you ca
 
 | Company | Role | Location | Focus | Salary | Posted |
 |---|---|---|---|---|---|
+| **[Cerebras](https://quant-scraper.com/companies/cerebras)** | [Power Validation Engineer New Grad](https://jobs.ashbyhq.com/cerebras/fb789d52-a72d-4d70-bdd1-44d290980490) | Sunnyvale | General | — | Dec 9 |
+| ↳ | [Electrical Engineer New Grad](https://jobs.ashbyhq.com/cerebras/1b4ca166-72a2-4af2-9910-6b3bfd61a676) | Sunnyvale | Hardware | — | Dec 9 |
 | **[Sierra](https://quant-scraper.com/companies/sierra)** | [Software Engineer, Agent (New Grad 2027)](https://jobs.ashbyhq.com/Sierra/d0e78ab0-92ac-4fec-a667-837fa371b1db) | London | Agents | — | Oct 27 |
 | **[Perplexity](https://quant-scraper.com/companies/perplexity)** | [Member of Technical Staff (New Grad)](https://jobs.ashbyhq.com/Perplexity/5a4cec8b-5688-497c-a5ec-884f75d09511) | San Francisco | General | — | Sep 29 |
 | ↳ | [Member of Technical Staff, AI Products (Early Career - Industry)](https://jobs.ashbyhq.com/Perplexity/daa9120e-94ff-46e0-b4bd-4d2d290cb409) | San Francisco | AI / ML | USD 180k–270k | Sep 23 |
-| **[Cerebras](https://quant-scraper.com/companies/cerebras)** | [Supplier Quality Engineer - New Grad](https://jobs.ashbyhq.com/cerebras/04ce4198-d9b6-4aae-ad11-97708033f94a) | Sunnyvale | General | — | Sep 18 |
+| **Cerebras** | [Supplier Quality Engineer - New Grad](https://jobs.ashbyhq.com/cerebras/04ce4198-d9b6-4aae-ad11-97708033f94a) | Sunnyvale | General | — | Sep 18 |
 | **[OpenAI](https://quant-scraper.com/companies/openai)** | [Software Engineer, Applied Emerging Talent (2027)](https://jobs.ashbyhq.com/openai/55150071-fce8-48f5-aea4-14ed78b83511) | San Francisco | Software | USD 180k | Sep 14 |
 | **[Fireworks AI](https://quant-scraper.com/companies/fireworks)** | [Member of Technical Staff, Systems Infrastructure (2026 PhD New Grad)](https://jobs.ashbyhq.com/fireworks/ad58a098-ef75-4a4b-8475-55c2653213ef) | San Mateo, New York | Systems | USD 200k–230k | Sep 8 |
 | **Sierra** | [Software Engineer, Agent (New Grad 2027)](https://jobs.ashbyhq.com/Sierra/79953d72-60d4-43e0-8c8c-6eccda422dce) | Singapore | Agents | — | Sep 7 |
